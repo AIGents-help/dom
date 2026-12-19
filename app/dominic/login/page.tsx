@@ -46,7 +46,7 @@ export default function DominicLoginPage() {
         <div className="mt-7 rounded-2xl border border-white/10 bg-[#0d1319] p-7 shadow-2xl shadow-black/40">
           <DominicBrandLockup size="md" />
           <h1 className="mt-7 font-saira text-3xl font-black">Sign in to DOMINIC</h1>
-          <p className="mt-2 text-sm leading-6 text-white/50">Open your free or licensed DOMINIC workspace.</p>
+          <p className="mt-2 text-sm leading-6 text-white/50">Open your DOMINIC workspace — DOM pilots, clients and free profiles.</p>
 
           <label className="mt-7 block">
             <span className="text-xs font-bold text-white/60">Email</span>

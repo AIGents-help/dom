@@ -52,7 +52,7 @@ export default function DominicDemo() {
       <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 10 }}>
         <span style={{ fontSize: 12, color: V.signal }}>VIEW-ONLY SAMPLE</span>
         <Link href="/dominic" style={btnGhost}>Open my workspace</Link>
-        <Link href="/dominic/licensing" style={btnGhost}>Free & Premium access</Link>
+        <Link href="/dominic/licensing" style={btnGhost}>How to get DOMINIC</Link>
       </div>
     </header>
     <div className="grid lg:grid-cols-[220px_minmax(0,1fr)]">

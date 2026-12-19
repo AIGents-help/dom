@@ -8,25 +8,27 @@ import {
   Check,
   Crosshair,
   Cuboid,
-  FileCheck2,
+  GitCompareArrows,
+  HardHat,
+  Home,
   Plane,
   ShieldCheck,
+  ScanSearch,
   Sparkles,
-  Users,
   Waypoints,
 } from "lucide-react";
 import DominicBrandLockup from "@/components/dominic/DominicBrandLockup";
 import DominicMascotImage from "@/components/dominic/DominicMascotImage";
 
 export const metadata: Metadata = {
-  title: "DOMINIC Software | Free Drone Operations Platform + Licensing",
+  title: "DOMINIC | The Software Behind Every DOM Mission",
   description:
-    "Start with DOMINIC free, then scale into professional drone operations, mapping, capture planning, team workflows, compliance, and enterprise licensing.",
+    "DOMINIC is the operations software DOM built to plan, fly, process, and deliver every drone mission to one standard — mission briefings, maps, measurements, AI-reviewed findings, and client-ready reports.",
   alternates: { canonical: "/dominic/licensing" },
   openGraph: {
-    title: "DOMINIC | Intelligent Drone Operations Software",
+    title: "DOMINIC | The Software Behind Every DOM Mission",
     description:
-      "Create a free DOMINIC profile and start planning smarter missions. Upgrade when your operation needs mapping, advanced workflows, team collaboration, and enterprise deployment.",
+      "Every DOM mission runs on DOMINIC: planned to SOP, flown to plan, processed into maps and 3D, reviewed by AI and people, and delivered as client-ready reports.",
     url: "https://droneopsman.com/dominic/licensing",
     siteName: "Drone Operation Management",
     type: "website",
@@ -36,145 +38,113 @@ export const metadata: Metadata = {
 const capabilities = [
   {
     icon: Waypoints,
-    title: "Mission Planning",
-    copy: "Build repeatable mission plans with smarter operational structure before the aircraft ever leaves the ground.",
+    title: "Mission Briefing",
+    copy: "Every mission starts with the same package: site, airspace, SOP, capture plan, and safety checks — before the aircraft leaves the ground.",
   },
   {
     icon: Crosshair,
     title: "Capture Planner",
-    copy: "Guided manual capture paths for objects, roofs, buildings, facades, interiors, stockpiles, and corridors.",
+    copy: "Guided, repeatable capture paths for roofs, buildings, facades, stockpiles, and corridors, so the next flight matches the last one.",
   },
   {
     icon: Cuboid,
-    title: "Mapping + 3D",
-    copy: "Turn field imagery into orthomosaics, measurements, point clouds, 3D reconstruction, and professional outputs.",
+    title: "Maps + 3D",
+    copy: "Flight imagery becomes orthomosaics, elevation models, point clouds, 3D models, and measurements you can check.",
   },
   {
-    icon: Plane,
-    title: "Pilot Workflow",
-    copy: "Standardize preflight, flight, post-flight, project records, approvals, and delivery without slowing the pilot down.",
+    icon: ScanSearch,
+    title: "AI-Reviewed Findings",
+    copy: "AI screens inspection photos and flags likely issues. A person confirms every finding before it reaches a report.",
+  },
+  {
+    icon: GitCompareArrows,
+    title: "Change Tracking",
+    copy: "Coming next: re-fly the same programmed mission and DOMINIC outlines what changed since the last flight, with AI review of each change.",
   },
   {
     icon: ShieldCheck,
     title: "Compliance + Safety",
-    copy: "Keep mission documentation, aircraft, pilot requirements, insurance, safety items, and audit history together.",
-  },
-  {
-    icon: BarChart3,
-    title: "Built to Scale",
-    copy: "Start as one pilot and grow into a multi-pilot, municipal, industrial, public-safety, or enterprise drone program.",
+    copy: "Mission records, airspace, aircraft, pilot qualifications, insurance, and audit history stay attached to every job.",
   },
 ];
 
 const audiences = [
-  ["Independent Pilots", "Start free and build a professional operating system around your own missions."],
-  ["Drone Service Companies", "Coordinate pilots, projects, repeatable workflows, and client delivery."],
-  ["Public Safety", "Build structured mission planning and operational readiness around response use cases."],
-  ["Municipalities", "Support inspections, documentation, emergency response, and recurring municipal operations."],
-  ["Industrial Teams", "Standardize complex inspection and capture workflows across sites and crews."],
-  ["Enterprise Programs", "Deploy DOMINIC as the software layer behind a larger drone operation."],
+  ["Roofing Contractors", "Measured roof maps and documented condition without sending a crew up a ladder."],
+  ["Insurance Restoration", "Before-and-after documentation, findings, and reports that hold up when a claim is reviewed."],
+  ["Construction Teams", "Repeat progress flights with maps, measurements, and a record of what changed week to week."],
+  ["Property Managers", "Scheduled roof and site checks with a running history for every building."],
+  ["Solar + Infrastructure", "Structured capture and findings for arrays, lines, and right-of-way."],
+  ["DOM Pilots", "The same planning, capture, and delivery workflow on every mission you fly for DOM."],
 ];
 
 const plans = [
   {
+    kicker: "DOM CLIENTS",
+    title: "Client Portal",
+    price: "Included",
+    suffix: "with every DOM mission",
+    copy: "Hire DOM for a mission and your maps, measurements, findings, and reports are delivered through DOMINIC. No software to buy or learn.",
+    items: ["Mission status and records", "Orthomosaic, 3D, and measurements", "Reviewed findings and photos", "Client-ready reports", "Project history for each site"],
+    cta: "Request a Mission",
+    href: "/request-mission",
+    featured: true,
+  },
+  {
     kicker: "DOM PILOT BENEFIT",
-    featured: false,
     title: "DOMINIC Premium",
     price: "Included",
     suffix: "with a DOM Pilot subscription",
-    copy: "An active DOM Pilot subscription includes all DOMINIC premium tools at no extra software charge. Free pilots keep the basic tools and can upgrade through their pilot account.",
-    items: ["All basic tools", "Projects, mapping and processing", "Map & 3D, measurements and exports", "DOMINIC HUB simulation", "Premium access follows your active pilot subscription"],
-    cta: "Open Pilot Account",
-    href: "/pilot?tab=profile",
+    copy: "Pilots who fly for DOM run every mission in DOMINIC. An active DOM Pilot subscription includes the premium tools at no extra software charge.",
+    items: ["Mission briefings and SOPs", "Projects, mapping, and processing", "Maps, 3D, measurements, and exports", "AI-reviewed inspection workflow", "Access follows your active pilot subscription"],
+    cta: "Fly for DOM",
+    href: "/fly-for-dom",
   },
   {
-    kicker: "FREE FOREVER",
-    title: "DOMINIC Free",
+    kicker: "FREE",
+    title: "Capture Planner",
     price: "$0",
-    suffix: "/ month",
-    copy: "Keep the core planning experience free forever. New accounts also receive a 30-day Operator trial for mapping and processing — no credit card required.",
-    items: [
-      "Free DOMINIC profile",
-      "Basic capture planning and saved plans",
-      "Manual Capture Planner",
-      "Basic mission planning",
-      "Preview next-generation modules",
-      "30-day Operator mapping + processing trial",
-    ],
+    suffix: "free profile",
+    copy: "Any pilot can create a free DOMINIC profile and use the Capture Planner to plan cleaner, repeatable missions. Existing free profiles keep their access.",
+    items: ["Free DOMINIC profile", "Manual Capture Planner", "Basic mission planning and saved plans", "View-only sample workspace", "Path to flying for DOM"],
     cta: "Create Free Profile",
     href: "/dominic/signup",
   },
   {
-    kicker: "SOLO / PROFESSIONAL",
-    title: "Operator License",
-    price: "Upgrade",
-    suffix: "when ready",
-    copy: "For independent pilots and small operators who need persistent projects, processing, mapping, and professional deliverables.",
-    items: [
-      "Everything in Free",
-      "Persistent DOMINIC projects",
-      "Mapping + processing workflows after the trial",
-      "3D + point-cloud tools",
-      "Deliverables and project history",
-    ],
-    cta: "Request Operator Pricing",
-    href: "mailto:info@droneopsman.com?subject=DOMINIC%20Operator%20License",
-  },
-  {
-    kicker: "GROWING OPERATION",
-    title: "Team License",
-    price: "Team",
-    suffix: "licensing",
-    copy: "For drone service companies and inspection teams coordinating multiple people, projects, aircraft, and customers.",
-    items: [
-      "Everything in Operator",
-      "Multi-user operations",
-      "Shared project workflows",
-      "Team roles and coordination",
-      "Centralized operational visibility",
-    ],
-    cta: "Request Team Pricing",
-    href: "mailto:info@droneopsman.com?subject=DOMINIC%20Team%20License",
-    featured: true,
-  },
-  {
-    kicker: "PUBLIC / INDUSTRIAL / ENTERPRISE",
-    title: "Organization License",
-    price: "Custom",
-    suffix: "deployment",
-    copy: "For municipalities, public safety, industrial programs, and enterprise teams that need controlled deployment and tailored workflows.",
-    items: [
-      "Everything in Team",
-      "DOMINIC HUB industrial operations environment",
-      "Organization-wide deployment",
-      "Configurable workflows",
-      "Advanced permissions and rollout",
-      "Integration planning",
-      "Implementation and onboarding scope",
-    ],
-    cta: "Discuss Your Program",
-    href: "mailto:info@droneopsman.com?subject=DOMINIC%20Organization%20License",
+    kicker: "OTHER OPERATORS + TEAMS",
+    title: "Waitlist",
+    price: "Not yet",
+    suffix: "available",
+    copy: "DOMINIC isn't sold as standalone software right now. We're proving it on DOM's own missions first. Join the list to hear when outside operator and team access opens.",
+    items: ["Notified when access opens", "First look at Change Tracking", "No commitment"],
+    cta: "Join the Waitlist",
+    href: "mailto:ops@droneopsman.com?subject=DOMINIC%20Waitlist",
   },
 ];
 
 const faqs = [
-  ["Is DOMINIC Premium included for subscribed DOM pilots?", "Yes. An active DOM Pilot subscription includes DOMINIC Premium at no extra charge. Free DOM pilots retain basic tools; premium access requires a subscription or a standalone software license. Future tools remain labeled simulations until their connected capabilities are available."],
-  ["Can I explore without signing in?", "Yes. The public sample workspace is view-only, uses fictional sample data, and does not require an account. Open Explore DOMINIC on the homepage."],
   [
-    "Is DOMINIC really free to start?",
-    "Yes. DOMINIC Free is permanent. The Manual Capture Planner, basic planning, assets and inspections, and simulations stay available without a paid license. New accounts also receive a 30-day Operator trial for mapping and processing.",
+    "Can I buy DOMINIC as standalone software?",
+    "Not right now. DOMINIC is the system DOM uses to run and deliver its own missions. Outside operator and team access will open later — join the waitlist to hear first.",
   ],
   [
-    "Do I need to be a DOM pilot to use DOMINIC?",
-    "No. DOMINIC is being separated from DOM pilot eligibility so software users can create a DOMINIC account without becoming a contracted DOM pilot.",
+    "What do DOM clients get?",
+    "Every DOM mission is delivered through DOMINIC: maps, measurements, 3D, reviewed findings, photos, and a client-ready report, kept together as a history for each site.",
   ],
   [
-    "Does DOMINIC only work with DJI?",
-    "No. DOMINIC is being designed around drone-agnostic operational workflows wherever possible so teams can standardize planning and documentation across different aircraft and interfaces.",
+    "Is DOMINIC Premium included for subscribed DOM pilots?",
+    "Yes. An active DOM Pilot subscription includes DOMINIC Premium at no extra charge. Free profiles keep the Capture Planner and basic planning.",
   ],
   [
-    "What changes when I upgrade?",
-    "After the 30-day Operator trial, Free remains available while persistent projects, mapping, processing, advanced 3D workflows, and deliverables require Operator or higher. DOMINIC HUB requires an Organization license for standalone users. Active DOM Pilot subscribers receive these premium tools automatically at no extra charge.",
+    "Does DOMINIC do live AR overlays during the flight?",
+    "No. DOMINIC works after the flight: AI screens the uploaded photos and people confirm the findings. Live, in-flight views are a later step and are shown only as labeled simulations today.",
+  ],
+  [
+    "What is Change Tracking?",
+    "Coming next. DOM re-flies the same programmed mission, DOMINIC lines the new map up with the earlier one, outlines what changed, and has AI and a reviewer check each change. How small a change it can catch depends on flight height — lower flights see finer detail.",
+  ],
+  [
+    "Can I explore without signing in?",
+    "Yes. The sample workspace is view-only, uses fictional data, and needs no account. Open Explore DOMINIC on the homepage.",
   ],
 ];
 
@@ -201,16 +171,16 @@ export default function DominicLicensingPage() {
           <nav className="hidden items-center gap-7 text-[11px] font-bold text-white/70 lg:flex">
             <a href="#platform" className="transition hover:text-white">DOMINIC</a>
             <a href="#features" className="transition hover:text-white">Features</a>
-            <a href="#industries" className="transition hover:text-white">Industries</a>
-            <a href="#licensing" className="border-b-2 border-[#F45A1E] pb-5 pt-5 text-white">Licensing</a>
-            <a href="#faq" className="transition hover:text-white">Resources</a>
+            <a href="#industries" className="transition hover:text-white">Who It Serves</a>
+            <a href="#licensing" className="border-b-2 border-[#F45A1E] pb-5 pt-5 text-white">Access</a>
+            <a href="#faq" className="transition hover:text-white">FAQ</a>
             <Link href="/about" className="transition hover:text-white">About</Link>
           </nav>
           <div className="flex items-center gap-2">
-            <Link href="/dominic/signup" className="hidden rounded-md border border-white/15 px-4 py-2 text-[11px] font-black text-white sm:inline-flex">Start Free</Link>
-            <a href="mailto:info@droneopsman.com?subject=DOMINIC%20Demo" className="inline-flex items-center gap-2 rounded-md bg-[#F45A1E] px-4 py-2 text-[11px] font-black text-black">
-              Request a Demo <ArrowRight className="h-3.5 w-3.5" />
-            </a>
+            <Link href="/dominic/demo" className="hidden rounded-md border border-white/15 px-4 py-2 text-[11px] font-black text-white sm:inline-flex">Explore Demo</Link>
+            <Link href="/request-mission" className="inline-flex items-center gap-2 rounded-md bg-[#F45A1E] px-4 py-2 text-[11px] font-black text-black">
+              Request a Mission <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
           </div>
         </div>
       </header>
@@ -236,39 +206,42 @@ export default function DominicLicensingPage() {
 
             <div className="mb-4 flex items-center gap-2 text-[10px] font-black uppercase tracking-[.2em] text-white/60">
               <span className="h-[2px] w-6 bg-[#F45A1E]" />
-              Plan <span className="text-[#F45A1E]">/</span> Fly <span className="text-[#F45A1E]">/</span> Process <span className="text-[#F45A1E]">/</span> Deliver
+              Plan <span className="text-[#F45A1E]">/</span> Fly <span className="text-[#F45A1E]">/</span> Process <span className="text-[#F45A1E]">/</span> Review <span className="text-[#F45A1E]">/</span> Deliver
             </div>
 
             <h1 className="text-5xl font-black leading-[.94] tracking-[-.055em] sm:text-6xl lg:text-[86px]">
-              License
+              Behind every
+              <br />
+              DOM mission
+              <span className="sr-only"> — </span>
               <br />
               <DominicWord />
             </h1>
 
             <p className="mt-5 max-w-[650px] text-lg font-semibold leading-7 text-white/82">
-              The intelligent drone operations software by Drone Operation Management.
+              The operations software DOM built to run every mission to one standard — from briefing to flight to client-ready report.
             </p>
             <p className="mt-2 text-sm font-bold tracking-[.02em] text-white/48">
-              Making your flights more intelligent.
+              Same perspective. Higher purpose.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
-                href="/dominic/signup"
+                href="/request-mission"
                 className="inline-flex items-center gap-2 rounded-md bg-[#F45A1E] px-6 py-3 text-sm font-black text-black transition hover:bg-[#ff7338]"
               >
-                Start Free <ArrowRight className="h-4 w-4" />
+                Request a Mission <ArrowRight className="h-4 w-4" />
               </Link>
-              <a
-                href="#licensing"
+              <Link
+                href="/dominic/demo"
                 className="inline-flex items-center gap-2 rounded-md border border-[#F45A1E]/70 bg-black/35 px-6 py-3 text-sm font-black text-white backdrop-blur-sm transition hover:bg-[#F45A1E]/10"
               >
-                View Licensing
-              </a>
+                See DOMINIC in Action
+              </Link>
             </div>
 
             <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-[10px] font-black uppercase tracking-[.08em] text-white/60">
-              {["Free to start", "Built for real operations", "Pilot to enterprise"].map((item) => (
+              {["Built by DOM", "Human-reviewed AI", "Every mission documented"].map((item) => (
                 <span key={item} className="inline-flex items-center gap-2">
                   <Check className="h-4 w-4 text-[#F45A1E]" /> {item}
                 </span>
@@ -287,18 +260,18 @@ export default function DominicLicensingPage() {
             </div>
 
             <div className="absolute right-[2%] top-[31%] max-w-[220px] rotate-[-5deg] text-right font-saira text-2xl font-black uppercase leading-[1.05] tracking-[-.03em] text-white">
-              Same skills.
+              One standard.
               <br />
-              Smarter
+              Every
               <br />
-              operations.
+              mission.
               <div className="ml-auto mt-3 h-[3px] w-28 bg-[#F45A1E]" />
             </div>
 
             <div className="absolute bottom-[9%] right-[1%] rounded-xl border border-white/10 bg-black/55 p-4 backdrop-blur-md">
-              <div className="text-[9px] font-black uppercase tracking-[.16em] text-[#F45A1E]">DOMINIC FREE</div>
-              <div className="mt-1 text-sm font-black">Create a profile. Plan your first mission.</div>
-              <div className="mt-1 text-[11px] text-white/55">No credit card required.</div>
+              <div className="text-[9px] font-black uppercase tracking-[.16em] text-[#F45A1E]">FOR DOM CLIENTS</div>
+              <div className="mt-1 text-sm font-black">Maps, findings, and reports in one place.</div>
+              <div className="mt-1 text-[11px] text-white/55">Included with every DOM mission.</div>
             </div>
           </div>
         </div>
@@ -309,15 +282,15 @@ export default function DominicLicensingPage() {
           <div className="border-b border-white/10 p-7 lg:border-b-0 lg:border-r">
             <div className="mb-3 h-[3px] w-7 bg-[#F45A1E]" />
             <h2 className="font-saira text-3xl font-black uppercase leading-[.96]">
-              A complete
+              One system,
               <br />
-              drone operations
+              mission to
               <br />
-              platform
+              delivery
             </h2>
             <p className="mt-5 text-sm leading-6 text-white/58">
-              From mission planning to final delivery, DOMINIC brings intelligence, structure,
-              and automation to the workflow.
+              DOMINIC is how DOM keeps every job consistent: the same briefing, the same capture plan,
+              the same review, and the same deliverables — whoever flies it.
             </p>
             <Link
               href="/dominic/demo"
@@ -346,7 +319,7 @@ export default function DominicLicensingPage() {
 
                 <div className="mt-3 grid gap-3 xl:grid-cols-[132px_1fr_176px]">
                   <div className="space-y-1">
-                    {["Dashboard", "Plan Mission", "Capture", "Process", "Map & 3D", "Deliver", "Compliance", "Team", "Assets", "Reports"].map((item, i) => (
+                    {["Dashboard", "Briefing", "Capture", "Process", "Map & 3D", "Findings", "Changes", "Deliver", "Compliance", "Reports"].map((item, i) => (
                       <div
                         key={item}
                         className={`rounded-md px-3 py-2 text-[9px] font-bold ${
@@ -364,7 +337,7 @@ export default function DominicLicensingPage() {
                         ["Plan", "Mission planning"],
                         ["Fly", "Guidance"],
                         ["Process", "Data processing"],
-                        ["Map & 3D", "Analyze"],
+                        ["Review", "AI + human"],
                         ["Deliver", "Share"],
                       ].map(([a, b], i) => (
                         <div key={a} className={`rounded-lg border p-3 ${i === 0 ? "border-[#F45A1E] bg-[#F45A1E]/12" : "border-white/10 bg-white/[.03]"}`}>
@@ -422,12 +395,12 @@ export default function DominicLicensingPage() {
           <div className="border-b border-white/10 p-7 lg:border-b-0 lg:border-r">
             <div className="mb-3 h-[3px] w-7 bg-[#F45A1E]" />
             <h2 className="font-saira text-3xl font-black uppercase leading-[.96]">
-              Powerful features.
+              Built for
               <br />
-              Real-world results.
+              DOM missions.
             </h2>
             <p className="mt-4 text-sm leading-6 text-white/50">
-              Everything you need for smarter, safer, and more productive drone operations.
+              What runs behind every DOM job today, plus Change Tracking coming next.
             </p>
           </div>
 
@@ -448,20 +421,18 @@ export default function DominicLicensingPage() {
           <div className="border-b border-white/10 p-7 lg:border-b-0 lg:border-r">
             <div className="mb-3 h-[3px] w-7 bg-[#F45A1E]" />
             <h2 className="font-saira text-3xl font-black uppercase leading-[.96]">
-              Built for the people
+              Who DOMINIC
               <br />
-              who move the world
-              <br />
-              forward
+              delivers for
             </h2>
             <p className="mt-4 text-sm leading-6 text-white/50">
-              From one pilot to complex organizations.
+              DOM&apos;s clients, and the pilots who fly for DOM.
             </p>
           </div>
 
           <div className="grid sm:grid-cols-2 xl:grid-cols-3">
             {audiences.map(([title, copy], index) => {
-              const icons = [Plane, Users, ShieldCheck, Building2, FileCheck2, BarChart3];
+              const icons = [Home, ShieldCheck, HardHat, Building2, BarChart3, Plane];
               const Icon = icons[index];
               return (
                 <div key={title} className="border-b border-white/10 p-6 sm:border-r">
@@ -480,14 +451,12 @@ export default function DominicLicensingPage() {
           <div className="border-b border-white/10 p-7 lg:border-b-0 lg:border-r">
             <div className="mb-3 h-[3px] w-7 bg-[#F45A1E]" />
             <h2 className="font-saira text-3xl font-black uppercase leading-[.96]">
-              Flexible licensing
+              How to get
               <br />
-              for every stage
-              <br />
-              of your operation
+              DOMINIC
             </h2>
             <p className="mt-4 text-sm leading-6 text-white/50">
-              Start at no cost. Upgrade only when your operation needs more.
+              DOMINIC comes with DOM&apos;s work. It isn&apos;t sold on its own yet.
             </p>
           </div>
 
@@ -503,7 +472,7 @@ export default function DominicLicensingPage() {
               >
                 {plan.featured ? (
                   <div className="absolute inset-x-0 top-0 rounded-t-xl bg-[#F45A1E] py-1 text-center text-[8px] font-black uppercase tracking-[.12em] text-black">
-                    Most Flexible
+                    Most Common
                   </div>
                 ) : null}
 
@@ -555,10 +524,10 @@ export default function DominicLicensingPage() {
       <section className="border-b border-white/10 bg-[#f2f3f4] text-[#10151b]">
         <div className="mx-auto grid max-w-[1536px] gap-px bg-black/10 md:grid-cols-4">
           {[
-            ["FREE TO START", "Create a DOMINIC profile with no credit card."],
-            ["BUILT FOR FIELD WORK", "Designed around actual drone operations, not generic project management."],
-            ["MULTI-MISSION", "Object scan, roofs, facades, interiors, stockpiles, corridors and more."],
-            ["GROWS WITH YOU", "Move from one pilot to team and organization licensing when needed."],
+            ["BUILT BY DOM", "Made by a working drone operation, around real missions."],
+            ["ONE STANDARD", "Same briefing, capture plan, review, and deliverables on every job."],
+            ["HUMAN-REVIEWED AI", "AI flags likely issues. A person confirms every finding."],
+            ["REPEATABLE", "Programmed missions that can be re-flown to see what changed."],
           ].map(([title, copy]) => (
             <div key={title} className="bg-white px-6 py-7">
               <div className="text-[10px] font-black tracking-[.14em] text-[#F45A1E]">{title}</div>
@@ -575,8 +544,8 @@ export default function DominicLicensingPage() {
               <div className="mb-3 h-[3px] w-7 bg-[#F45A1E]" />
               <h2 className="font-saira text-3xl font-black uppercase">Common questions</h2>
             </div>
-            <Link href="/dominic/signup" className="hidden text-xs font-black text-[#F45A1E] sm:inline-flex sm:items-center sm:gap-2">
-              Start Free <ArrowRight className="h-4 w-4" />
+            <Link href="/request-mission" className="hidden text-xs font-black text-[#F45A1E] sm:inline-flex sm:items-center sm:gap-2">
+              Request a Mission <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
 
@@ -609,33 +578,33 @@ export default function DominicLicensingPage() {
               drone operations.
             </h2>
             <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-xs font-bold text-white/58">
-              <span>Mission Planning</span>
+              <span>Mission Briefing</span>
               <span className="text-[#F45A1E]">•</span>
-              <span>Mapping + 3D</span>
+              <span>Maps + 3D</span>
               <span className="text-[#F45A1E]">•</span>
-              <span>Workflow Automation</span>
+              <span>AI-Reviewed Findings</span>
               <span className="text-[#F45A1E]">•</span>
               <span>Compliance</span>
               <span className="text-[#F45A1E]">•</span>
-              <span>Pilot to Enterprise Scalability</span>
+              <span>Change Tracking (coming next)</span>
             </div>
           </div>
 
           <div className="rounded-xl border border-white/12 bg-black/55 p-7 backdrop-blur-md">
-            <div className="text-[10px] font-black uppercase tracking-[.16em] text-[#F45A1E]">Ready to use DOMINIC?</div>
+            <div className="text-[10px] font-black uppercase tracking-[.16em] text-[#F45A1E]">Need a site mapped or inspected?</div>
             <h3 className="mt-3 font-saira text-2xl font-black">
-              Start free. Upgrade when the operation demands it.
+              Hire DOM. Get DOMINIC with it.
             </h3>
             <p className="mt-3 text-sm leading-6 text-white/52">
-              Create your DOMINIC profile now or talk with DOM about team and organization licensing.
+              Request a mission and your results arrive through DOMINIC. Pilots can fly for DOM and run every job in it.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <Link href="/dominic/signup" className="inline-flex items-center gap-2 rounded-md bg-[#F45A1E] px-5 py-3 text-xs font-black text-black">
-                Create Free Profile <ArrowRight className="h-4 w-4" />
+              <Link href="/request-mission" className="inline-flex items-center gap-2 rounded-md bg-[#F45A1E] px-5 py-3 text-xs font-black text-black">
+                Request a Mission <ArrowRight className="h-4 w-4" />
               </Link>
-              <a href="mailto:info@droneopsman.com?subject=DOMINIC%20Software%20Licensing" className="inline-flex items-center gap-2 rounded-md border border-white/20 px-5 py-3 text-xs font-black text-white">
-                Request a Demo
-              </a>
+              <Link href="/fly-for-dom" className="inline-flex items-center gap-2 rounded-md border border-white/20 px-5 py-3 text-xs font-black text-white">
+                Fly for DOM
+              </Link>
             </div>
           </div>
         </div>

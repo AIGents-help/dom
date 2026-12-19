@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-export const DOMINIC_MASCOT_SRC = "/brand/dominic-mascot.webp";
+export const DOMINIC_MASCOT_SRC = "/brand/dominic-mascot-cutout.webp";
 
 export default function DominicMascotImage({
   className = "",

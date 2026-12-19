@@ -68,12 +68,12 @@ export default function DominicSignupPage() {
             </div>
 
             <div className="mt-8">
-              <div className="text-[10px] font-black uppercase tracking-[.18em] text-[#F45A1E]">Free Forever</div>
+              <div className="text-[10px] font-black uppercase tracking-[.18em] text-[#F45A1E]">Free Capture Planner</div>
               <h1 className="mt-2 font-saira text-4xl font-black tracking-[-.04em] sm:text-5xl">
                 Create your DOMINIC profile.
               </h1>
               <p className="mt-4 max-w-xl text-sm leading-6 text-white/55">
-                Start with DOMINIC Home, manual Capture Planner, basic mission planning, and preview access to upcoming modules. No credit card required.
+                Plan cleaner, repeatable missions with the Capture Planner and basic mission planning — the same tools DOM pilots start with. No credit card required. Want the full toolset? Fly for DOM.
               </p>
             </div>
 
@@ -118,9 +118,9 @@ export default function DominicSignupPage() {
             <DominicMascotImage priority className="object-contain object-bottom" />
           </div>
           <div className="absolute bottom-12 left-10 right-10 rounded-xl border border-white/10 bg-black/55 p-5 backdrop-blur-md">
-            <div className="text-[10px] font-black uppercase tracking-[.16em] text-[#F45A1E]">DOMINIC FREE</div>
+            <div className="text-[10px] font-black uppercase tracking-[.16em] text-[#F45A1E]">FREE PROFILE</div>
             <div className="mt-2 font-saira text-2xl font-black">Same perspective. Higher purpose.</div>
-            <p className="mt-2 text-sm leading-6 text-white/55">Start planning smarter missions today. Upgrade only when your operation needs more.</p>
+            <p className="mt-2 text-sm leading-6 text-white/55">Plan like a DOM pilot today. Premium tools come with flying for DOM.</p>
           </div>
         </div>
       </div>

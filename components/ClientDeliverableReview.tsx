@@ -139,8 +139,8 @@ export default function ClientDeliverableReview({ initial }: { initial: Delivera
             alignItems: "center",
           }}
         >
-          <div style={{ width: 60, height: 60, position: "relative", borderRadius: 10, overflow: "hidden" }}>
-            <DominicMascotImage className="object-cover" />
+          <div style={{ width: 60, height: 60, position: "relative", borderRadius: 10, overflow: "hidden", background: "#0A0F14" }}>
+            <DominicMascotImage className="object-cover object-top" />
           </div>
           <div>
             <div style={{ color: V.signal, fontSize: 10, fontWeight: 900, letterSpacing: ".1em", textTransform: "uppercase" }}>

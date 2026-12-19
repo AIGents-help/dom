@@ -165,7 +165,7 @@ export default function DominicApp() {
           <DominicBrandLockup size="sm" />
           <h1 style={{ marginTop: 18, fontSize: 20, fontWeight: 900 }}>DOMINIC access could not be verified</h1>
           <p style={{ marginTop: 8, color: MUTED, fontSize: 12, lineHeight: 1.55 }}>{accessError}</p>
-          <button onClick={() => router.push("/dominic/licensing")} style={{ marginTop: 16, border: 0, borderRadius: 8, background: ORANGE, color: "#160A02", padding: "10px 14px", fontWeight: 900, cursor: "pointer" }}>View Licensing</button>
+          <button onClick={() => router.push("/dominic/licensing")} style={{ marginTop: 16, border: 0, borderRadius: 8, background: ORANGE, color: "#160A02", padding: "10px 14px", fontWeight: 900, cursor: "pointer" }}>How to Get DOMINIC</button>
         </div>
       </div>
     );
@@ -272,7 +272,7 @@ export default function DominicApp() {
           </button>
           <button
             onClick={() => router.push("/dominic/licensing")}
-            aria-label="Manage DOMINIC license"
+            aria-label="DOMINIC access"
             style={{
               border: `1px solid ${LINE}`,
               background: PANEL,
@@ -286,7 +286,7 @@ export default function DominicApp() {
               gap: 7,
             }}
           >
-            <KeyRound size={15} /> {!compactViewport ? "License" : null}
+            <KeyRound size={15} /> {!compactViewport ? "Access" : null}
           </button>
         </div>
       </header>
@@ -358,13 +358,13 @@ export default function DominicApp() {
                   <div style={{ minHeight: 560, display: "grid", placeItems: "center", padding: 28 }}>
                     <div style={{ maxWidth: 560, textAlign: "center", border: `1px solid ${LINE}`, borderRadius: 14, padding: 26, background: "#10171E" }}>
                       <div style={{ color: ORANGE, fontSize: 10, fontWeight: 900, letterSpacing: ".14em", textTransform: "uppercase" }}>
-                        {activeModule === "DOMINIC HUB" ? "Organization License" : "Operator License"}
+                        DOMINIC Premium
                       </div>
-                      <h2 style={{ marginTop: 8, fontSize: 24, fontWeight: 900 }}>{activeModule} is a licensed DOMINIC module</h2>
+                      <h2 style={{ marginTop: 8, fontSize: 24, fontWeight: 900 }}>{activeModule} is a DOMINIC Premium tool</h2>
                       <p style={{ marginTop: 8, color: MUTED, fontSize: 12, lineHeight: 1.6 }}>
-                        DOMINIC Free includes basic capture planning, assets and inspections, and simulations. Premium tools are included at no extra charge with an active DOM Pilot subscription. Standalone software licenses are also available.
+                        Your free profile includes the Capture Planner, basic planning and the sample tools. Premium tools come with an active DOM Pilot subscription. DOMINIC isn&apos;t sold as standalone software yet — outside operators can join the waitlist.
                       </p>
-                      <button onClick={() => router.push("/dominic/licensing")} style={{ marginTop: 16, border: 0, borderRadius: 8, background: ORANGE, color: "#160A02", padding: "10px 14px", fontWeight: 900, cursor: "pointer" }}>View Licensing</button>
+                      <button onClick={() => router.push("/dominic/licensing#licensing")} style={{ marginTop: 16, border: 0, borderRadius: 8, background: ORANGE, color: "#160A02", padding: "10px 14px", fontWeight: 900, cursor: "pointer" }}>How to Get DOMINIC</button>
                     </div>
                   </div>
                 ) : activeModule === "DOMINIC HUB" ? (

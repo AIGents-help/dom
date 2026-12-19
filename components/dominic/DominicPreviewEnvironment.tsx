@@ -7,9 +7,9 @@ import { V } from "@/components/mapper/theme";
 type PreviewModule = "Live Flight" | "AR View" | "AI Copilot";
 const tools: PreviewModule[] = ["Live Flight", "AR View", "AI Copilot"];
 const explanation: Record<PreviewModule, string> = {
-  "Live Flight": "The future tool is intended to show connected aircraft position, telemetry, camera feeds and mission alerts alongside the planned route.",
-  "AR View": "The future tool is intended to align asset names, prior findings and inspection targets with a live camera view.",
-  "AI Copilot": "The future tool is intended to suggest missing coverage and inspection candidates using project imagery and telemetry, with decisions left to the pilot.",
+  "Live Flight": "A later tool. It would show connected aircraft position, telemetry, camera feed and alerts along the planned route. Not live today: DOMINIC works from uploaded flight data.",
+  "AR View": "A later tool. It would line up asset names, prior findings and inspection targets with the live aircraft camera. Coming sooner: Change Tracking compares repeat flights of the same mission after landing and outlines what changed.",
+  "AI Copilot": "AI screens inspection photos after the flight, flags likely issues and suggests missing coverage. A person confirms every finding before it reaches a report.",
 };
 const frames = [
   { x: 90, y: 220, altitude: 0, battery: 100, coverage: 0, event: "Sample aircraft at the launch point." },

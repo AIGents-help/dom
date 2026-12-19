@@ -6,18 +6,31 @@ import { useEffect, useState } from "react";
 type ConsentChoice = "accepted" | "essential";
 
 const STORAGE_KEY = "dom-cookie-consent";
+const COOKIE_NAME = "dom_cookie_consent";
+
+export function hasConsentChoice() {
+  if (document.cookie.split("; ").some((c) => c.startsWith(`${COOKIE_NAME}=`))) return true;
+  try {
+    return Boolean(window.localStorage.getItem(STORAGE_KEY));
+  } catch {
+    return false;
+  }
+}
 
 export default function CookieConsent() {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    setVisible(!window.localStorage.getItem(STORAGE_KEY));
+    setVisible(!hasConsentChoice());
   }, []);
 
   function save(choice: ConsentChoice) {
-    window.localStorage.setItem(STORAGE_KEY, choice);
-    document.cookie = `dom_cookie_consent=${choice}; path=/; max-age=31536000; samesite=lax`;
+    document.cookie = `${COOKIE_NAME}=${choice}; path=/; max-age=31536000; samesite=lax; secure`;
+    try {
+      window.localStorage.setItem(STORAGE_KEY, choice);
+    } catch {}
     setVisible(false);
+    window.dispatchEvent(new Event("dom-consent-saved"));
   }
 
   if (!visible) return null;

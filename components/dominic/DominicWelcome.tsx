@@ -16,8 +16,8 @@ import {
   Factory,
   FolderKanban,
   Sparkles,
-  CircleHelp,
   GraduationCap,
+  GitCompareArrows,
 } from "lucide-react";
 
 const ORANGE = "#F45A1E";
@@ -40,7 +40,7 @@ const modules: DominicModuleCard[] = [
   {
     module: "Capture Planner",
     title: "Capture Planner",
-    description: "Plan coverage, overlap, camera angles, checkpoints and safe capture paths before takeoff.",
+    description: "Plan repeatable coverage, overlap, camera angles, checkpoints and safe capture paths before takeoff.",
     icon: Crosshair,
     priority: true,
     image: captureImage,
@@ -48,35 +48,35 @@ const modules: DominicModuleCard[] = [
   {
     module: "Projects",
     title: "Projects & Mapping",
-    description: "Upload imagery, process maps and 3D models, measure, analyze and build deliverables.",
+    description: "Upload flight imagery, process maps and 3D models, measure, and build client-ready deliverables.",
     icon: FolderKanban,
     image: projectsImage,
   },
   {
     module: "DOMINIC HUB",
     title: "DOMINIC HUB",
-    description: "Mission planning, fleet management, live operations, sensors, alerts and simulation.",
+    description: "Missions, aircraft, crews and safety status in one operations view. Simulation today.",
     icon: Factory,
     image: hubImage,
   },
   {
     module: "Live Flight",
-    title: "Live Flight",
-    description: "Real-time aircraft view, telemetry, camera feed and mission monitoring.",
+    title: "Live Flight · Later",
+    description: "Planned later: connected aircraft telemetry and camera feed. Labeled simulation today.",
     icon: Activity,
     image: liveImage,
   },
   {
     module: "AR View",
-    title: "AR View",
-    description: "Augmented-reality overlays for field context, alignment and on-site validation.",
+    title: "AR View · Later",
+    description: "Planned later: calibrated overlays on the live aircraft camera. Needs the DJI inspection bridge.",
     icon: Box,
     image: arImage,
   },
   {
     module: "AI Copilot",
     title: "AI Copilot",
-    description: "Mission guidance, checklists, analysis and contextual assistance inside DOMINIC.",
+    description: "AI screens inspection photos after the flight and flags likely issues. A person confirms each one.",
     icon: Sparkles,
     image: aiImage,
   },
@@ -145,7 +145,7 @@ export default function DominicWelcome({ onOpen }: { onOpen: (module: string) =>
                   </div>
                   <div style={{ color: "#AAB5BF", fontSize: 9, lineHeight: 1.5, marginTop: 9, minHeight: 55 }}>{item.description}</div>
                   <div style={{ marginTop: 11, border: item.priority ? "1px solid rgba(244,90,30,.8)" : "1px solid " + LINE, background: item.priority ? "linear-gradient(90deg," + ORANGE_DARK + "," + ORANGE + ")" : PANEL_2, color: item.priority ? "#160801" : TEXT, borderRadius: 7, padding: "8px 9px", fontSize: 8, fontWeight: 900, display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                    {"Open " + item.title.replace("Projects & Mapping", "Projects")} <ArrowRight size={12} />
+                    {"Open " + item.title.replace("Projects & Mapping", "Projects").replace(" · Later", "")} <ArrowRight size={12} />
                   </div>
                 </div>
               </button>
@@ -161,8 +161,8 @@ export default function DominicWelcome({ onOpen }: { onOpen: (module: string) =>
           <button onClick={() => onOpen("Capture Planner")} style={{ marginLeft: "auto", border: "1px solid " + ORANGE, background: "transparent", color: ORANGE, borderRadius: 7, padding: "8px 12px", fontSize: 8, fontWeight: 900, cursor: "pointer" }}>Start Here</button>
         </div>
         <div style={{ padding: "14px 16px", display: "flex", alignItems: "center", gap: 12, borderRight: "1px solid " + LINE }}>
-          <div style={{ width: 40, height: 40, borderRadius: "50%", display: "grid", placeItems: "center", background: "#202831" }}><CircleHelp size={19} color="#D8E0E7" /></div>
-          <div><div style={{ fontSize: 11, fontWeight: 900 }}>Need help?</div><div style={{ color: MUTED, fontSize: 9, marginTop: 4 }}>Guides, tutorials and support resources.</div></div>
+          <div style={{ width: 40, height: 40, borderRadius: "50%", display: "grid", placeItems: "center", background: "#202831" }}><GitCompareArrows size={19} color="#D8E0E7" /></div>
+          <div><div style={{ fontSize: 11, fontWeight: 900 }}>Coming next: Change Tracking</div><div style={{ color: MUTED, fontSize: 9, marginTop: 4 }}>Re-fly the same programmed mission and DOMINIC outlines what changed, with AI and human review.</div></div>
         </div>
         <div style={{ padding: "0 18px", display: "grid", placeItems: "center", color: "#7E8A96", fontSize: 8, fontWeight: 900, letterSpacing: ".22em", whiteSpace: "nowrap" }}>MAP · MEASURE · ANALYZE · DELIVER</div>
       </section>

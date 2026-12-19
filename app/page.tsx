@@ -83,15 +83,16 @@ export default function HomePage() {
               <DominicBrandLockup size="lg" />
             </div>
             <p className="mt-4 max-w-[430px] text-[13px] leading-6 text-white/82">
-              DOMINIC takes your drone data and turns it into clear maps, measurements,
-              analysis, and professional deliverables — one workflow built for real operations.
+              DOMINIC is the software behind every DOM mission. It turns each flight into
+              clear maps, measurements, AI-reviewed findings, and client-ready reports — and
+              coming next, shows what changed since your last flight.
             </p>
 
             <div className="mt-5 grid grid-cols-2 gap-2">
               {[
                 [MapPinned, "Map", "2D & 3D"],
                 [Ruler, "Measure", "Dimensions"],
-                [BarChart3, "Analyze", "Insights"],
+                [BarChart3, "Review", "AI + human"],
                 [Cloud, "Deliver", "Reports"],
               ].map(([Icon, title, copy]) => {
                 const I = Icon as typeof MapPinned;
@@ -111,8 +112,8 @@ export default function HomePage() {
               <Link href="/dominic/demo" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-md bg-[#F45A1E] px-5 py-3 text-[11px] font-black text-black transition hover:bg-[#ff7338]">
                 Explore DOMINIC <ArrowRight className="h-3.5 w-3.5" />
               </Link>
-              <Link href="/pilot/login" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-md border border-white/20 px-5 py-3 text-[11px] font-black text-white hover:border-[#F45A1E]">
-                Pilot Login / Get Access
+              <Link href="/dominic/licensing" className="inline-flex items-center gap-2 rounded-md border border-white/20 px-5 py-3 text-[11px] font-black text-white hover:border-[#F45A1E]">
+                How to Get DOMINIC
               </Link>
             </div>
           </div>
